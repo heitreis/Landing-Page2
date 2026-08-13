@@ -1,0 +1,283 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color:steelblue;
+}
+.cabeçalho{
+    background-color: white;
+    height: 100px;
+    width:auto;
+    align-items: center;
+    display: flex;
+    
+}
+.cabeçalho img{
+    height: 100px;
+    margin-left: 170px;
+    
+}
+#opc {
+    display: flex;
+    gap: 50px;
+    margin-left: auto;
+    margin-right: 50px;
+    
+    list-style: none;
+    background-color: white;
+}
+#opc li{
+    background-color: white;
+}
+#opc a{
+   background-color: white;
+   color: black;
+   text-decoration-color: white;
+}
+#opc a:hover{
+    text-decoration-color:black ;
+    transition: 0.7s;
+}
+
+#cv1{
+    display: flex;
+    font-size: 27px;
+}
+#cv1 img{
+height: 650px;
+}
+#cv1 p{
+    margin-left: 95px;
+    margin-top: 95px;
+}
+#ca{
+    background-color: white;
+    align-items:center;
+    justify-content: center;
+    display: flex;
+    height: 75px;
+    width: 300px;
+    position: absolute;
+    top: 600px;
+    left: 660px;
+}
+#ca h2{
+    background-color: white;
+    font-family: sans-serif;
+}
+#ca a{
+    background-color: white;
+    font-size: 26px ;
+    color: black;
+    text-decoration-color: white;
+    
+}
+#ca a:hover{
+    text-decoration: underline;
+    transition: 1s;
+}
+#ca img{
+    height: 75px;
+}
+#rl2{
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background-color:rgb(8, 60, 73);
+}
+#rl2 h1{
+        background-color:rgb(8, 60, 73);
+        font-family: sans-serif;
+}
+#cv2 img{
+    
+  height: 900px;
+  width: 500px;
+  object-position: top;
+  object-fit: cover;
+
+}
+#cv2{
+    display: flex;
+    justify-content: end;
+}
+#vermei{
+    position: absolute;
+    left: 0;
+    width: 845px;
+    height: 900px;
+    background-color:#462020;
+    font-size: 30px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+#vermei p{
+    background-color: #462020;
+    color: white;
+   
+}
+#sm{
+    height: 75px;
+    width: 340px;
+    margin-top: 70%;
+    background-color:gray;
+    position: absolute;
+    justify-content: center;
+    align-items:center ;
+    display: flex;
+    
+}
+#sm a{
+    color: white;
+    background-color: gray;
+    text-decoration-color: gray;
+}
+#sm a:hover{
+    text-decoration-color: white;
+    transition: 1s;
+}
+#sm h2{
+    background-color: gray;
+}
+#pc{
+    height: 100px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+#pc h2{
+    background-color: white;
+    font-family:fantasy ;
+    font-size: 30px;
+}
+
+#rodape-nike {
+  background-color: #111;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.conteudo-rodape {
+  background-color: #111;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.columna-links {
+  background-color: #111;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.columna-links h3 {
+  font-size: 12px;
+  margin: 0 0 5px 0;
+  background-color: #111;
+}
+
+.columna-links a {
+  background-color: #111;
+  color: #fff;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.columna-links a:hover {
+  text-decoration: underline;
+}
+
+.destaque a {
+  color: #fff;
+  font-weight: bold;
+}
+
+.redes-sociais {
+  flex-direction: row;
+  gap: 10px;
+}
+
+.redes-sociais a {
+  background-color: #000;
+  color: #fff;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.redes-sociais a:hover {
+  background-color: #222;
+}
+
+.base-rodape {
+  background-color: #111;
+  border-top: 1px solid #fff;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+  font-size: 11px;
+  color: #fff;
+}
+
+.direitos {
+  display: flex;
+  gap: 15px;
+}
+
+.direitos span {
+  color: #fff;
+  background-color: #111;
+}
+
+.direitos p {
+  margin: 0;
+  background-color: #111;
+}
+
+.links-legais {
+  display: flex;
+  gap: 15px;
+}
+
+.links-legais a {
+  background-color: #111;
+  color: #fff;
+  text-decoration: none;
+}
+
+.links-legais a:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  .conteudo-rodape {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .base-rodape {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
